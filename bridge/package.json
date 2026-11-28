@@ -1,0 +1,19 @@
+{
+  "name": "rimworld-mcp",
+  "version": "0.19.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP stdio bridge for the RimWorld 1.6 companion mod",
+  "main": "index.js",
+  "bin": {
+    "rimworld-mcp": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "smoke": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

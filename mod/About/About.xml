@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimWorld MCP Companion</name>
+  <author>RimWorld MCP Contributors</author>
+  <packageId>local.rimworld.mcp</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modVersion>0.19.0</modVersion>
+  <description>本地面向 AI 操作端的 RimWorld 1.6 接口。只通过玩家可用的原版操作路径提供殖民地读数与征召移动；监听 127.0.0.1:47821，不修改物品、属性、血量或传送单位。仅需 Core，不依赖任何 DLC。</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+</ModMetaData>

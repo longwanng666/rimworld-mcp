@@ -1,0 +1,9 @@
+{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"protocol-test","version":"1"}}}
+{"jsonrpc":"2.0","method":"notifications/initialized"}
+{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"world_state","arguments":{}}}
+{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"draft","arguments":{"colonist":"阿明","x":120,"z":95}}}
+{"jsonrpc":"2.0","id":5,"method":"tools/call","params":{"name":"draft","arguments":{"colonist":"阿明","x":"120","z":95}}}
+{"jsonrpc":"2.0","id":6,"method":"tools/call","params":{"name":"designate","arguments":{"action":"chop","rect":{"x1":110,"z1":90,"x2":114,"z2":94}}}}
+{"jsonrpc":"2.0","id":7,"method":"tools/call","params":{"name":"designations_of","arguments":{"rect":{"x1":110,"z1":90,"x2":114,"z2":94}}}}
+{"jsonrpc":"2.0","id":8,"method":"tools/call","params":{"name":"camera_jump","arguments":{"x":120,"z":95}}}
